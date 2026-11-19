@@ -1,0 +1,107 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    background: #0f172a;
+    color: #e2e8f0;
+    line-height: 1.6;
+}
+
+.contenedor {
+    max-width: 640px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.tarjeta {
+    background: #1e293b;
+    padding: 2rem;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    margin-bottom: 1.5rem;
+}
+
+h1, h2, h3 {
+    color: #38bdf8;
+    margin-top: 0;
+}
+
+p {
+    margin: 0.5rem 0 1rem;
+}
+
+input {
+    font: inherit;
+    padding: 0.6rem 0.8rem;
+    border-radius: 8px;
+    border: 1px solid #334155;
+    background: #0f172a;
+    color: #e2e8f0;
+    width: 100%;
+    margin-bottom: 0.8rem;
+}
+
+input[type="hidden"] {
+    display: none;
+}
+
+.boton {
+    background: #38bdf8;
+    color: #0f172a;
+    border: 0;
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.15s, transform 0.15s;
+}
+
+.boton:hover {
+    background: #7dd3fc;
+    transform: translateY(-2px);
+}
+
+.boton:active {
+    transform: translateY(0);
+}
+
+.mensaje {
+    padding: 1rem;
+    border-radius: 8px;
+    margin: 1rem 0;
+}
+
+.acierto {
+    background: #14532d;
+    color: #bbf7d0;
+}
+
+.error {
+    background: #7f1d1d;
+    color: #fecaca;
+}
+
+.pista {
+    background: #1e3a8a;
+    color: #bfdbfe;
+}
+
+pre {
+    background: #0f172a;
+    padding: 1rem;
+    border-radius: 8px;
+    overflow-x: auto;
+    color: #94a3b8;
+}
+
+a {
+    color: #38bdf8;
+}
+
+a:hover {
+    color: #7dd3fc;
+}
